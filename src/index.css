@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Manrope:wght@300;400;600;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Noto Serif", serif;
+  --font-body: "Manrope", sans-serif;
+  
+  --color-primary: #f2ca50;
+  --color-primary-dark: #d4af37;
+  --color-surface: #131313;
+  --color-surface-light: #1c1b1b;
+  --color-on-surface: #e5e2e1;
+  --color-on-surface-variant: #d0c5af;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-body;
+  }
+}
+
+.gold-gradient {
+  background: linear-gradient(45deg, #f2ca50, #d4af37);
+}
+
+.glass-panel {
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
